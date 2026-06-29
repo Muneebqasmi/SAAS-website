@@ -1,0 +1,176 @@
+/* ================= FLOATING BACKGROUND ================= */
+
+@keyframes glowFloatOne{
+    0%{
+        transform:translate(0px,0px);
+    }
+    50%{
+        transform:translate(40px,30px);
+    }
+    100%{
+        transform:translate(0px,0px);
+    }
+}
+
+@keyframes glowFloatTwo{
+    0%{
+        transform:translate(0px,0px);
+    }
+    50%{
+        transform:translate(-35px,25px);
+    }
+    100%{
+        transform:translate(0px,0px);
+    }
+}
+
+.glow_one{
+    animation:glowFloatOne 8s ease-in-out infinite;
+}
+
+.glow_two{
+    animation:glowFloatTwo 10s ease-in-out infinite;
+}
+
+
+/* ================= HERO ENTRANCE ================= */
+
+@keyframes fadeLeft{
+    from{
+        opacity:0;
+        transform:translateX(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0px);
+    }
+}
+
+@keyframes fadeRight{
+    from{
+        opacity:0;
+        transform:translateX(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0px);
+    }
+}
+
+.hero_left{
+    animation:fadeLeft 1.1s ease forwards;
+}
+
+.hero_right{
+    animation:fadeRight 1.1s ease forwards;
+}
+
+
+/* ================= FLOAT CARD ================= */
+
+@keyframes cardFloat{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.mini_card{
+    animation:cardFloat 4s ease-in-out infinite;
+}
+
+.mini_card:nth-child(2){
+    animation-delay:1s;
+}
+
+
+/* ================= LOGO STRIP ================= */
+
+@keyframes logoSlide{
+    0%{
+        transform:translateX(0px);
+    }
+    50%{
+        transform:translateX(10px);
+    }
+    100%{
+        transform:translateX(0px);
+    }
+}
+
+.logo_strip span{
+    animation:logoSlide 3s ease-in-out infinite;
+}
+
+.logo_strip span:nth-child(2){
+    animation-delay:0.4s;
+}
+
+.logo_strip span:nth-child(3){
+    animation-delay:0.8s;
+}
+
+.logo_strip span:nth-child(4){
+    animation-delay:1.2s;
+}
+
+.logo_strip span:nth-child(5){
+    animation-delay:1.6s;
+}
+
+
+/* ================= CARD HOVER ================= */
+
+@keyframes pulseGlow{
+    0%{
+        box-shadow:0 0 0 rgba(124,58,237,0);
+    }
+    50%{
+        box-shadow:0 0 30px rgba(124,58,237,0.25);
+    }
+    100%{
+        box-shadow:0 0 0 rgba(124,58,237,0);
+    }
+}
+
+.feature_card:hover{
+    animation:pulseGlow 1.3s ease;
+}
+
+
+/* ================= CTA BUTTON ================= */
+
+@keyframes softPulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.03);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+.cta_section button{
+    animation:softPulse 2.5s infinite;
+}
+
+
+/* ================= SCROLL REVEAL CLASS ================= */
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 0.9s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0px);
+}

@@ -1,0 +1,159 @@
+/* ================= 1100px ================= */
+
+@media(max-width:1100px){
+
+    .hero_left h1{
+        font-size:3.2rem;
+    }
+
+    .feature_grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .pricing_wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .premium_plan{
+        transform:none;
+    }
+
+    .metric_wrapper{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .showcase_section{
+        grid-template-columns:1fr;
+    }
+}
+
+
+/* ================= 900px ================= */
+
+@media(max-width:900px){
+
+    .nav_links{
+        display:none;
+    }
+
+    .nav_btn{
+        display:none;
+    }
+
+    .mobile_menu_btn{
+        display:block;
+        font-size:1.8rem;
+        cursor:pointer;
+    }
+
+    .hero_section{
+        grid-template-columns:1fr;
+        text-align:center;
+        min-height:auto;
+        padding-top:60px;
+    }
+
+    .hero_left p{
+        margin:auto;
+        margin-bottom:35px;
+    }
+
+    .hero_buttons{
+        justify-content:center;
+    }
+
+    .section_title h2{
+        font-size:2.2rem;
+    }
+
+    .showcase_left{
+        text-align:center;
+    }
+}
+
+
+/* ================= 700px ================= */
+
+@media(max-width:700px){
+
+    section{
+        padding:80px 0;
+    }
+
+    .hero_left h1{
+        font-size:2.4rem;
+    }
+
+    .feature_grid{
+        grid-template-columns:1fr;
+    }
+
+    .metric_wrapper{
+        grid-template-columns:1fr;
+        gap:45px;
+    }
+
+    .pricing_wrapper{
+        gap:25px;
+    }
+
+    .testimonial_section h2,
+    .faq_section h2,
+    .cta_section h2{
+        font-size:2rem;
+    }
+
+    .showcase_left h2{
+        font-size:2.2rem;
+    }
+}
+
+
+/* ================= 500px ================= */
+
+@media(max-width:500px){
+
+    .container{
+        width:92%;
+    }
+
+    .navbar{
+        min-height:75px;
+    }
+
+    .logo_box h2{
+        font-size:1.3rem;
+    }
+
+    .hero_tag{
+        font-size:0.75rem;
+    }
+
+    .hero_left h1{
+        font-size:2rem;
+    }
+
+    .primary_btn,
+    .secondary_btn{
+        padding:14px 18px;
+        font-size:0.85rem;
+    }
+
+    .dashboard_panel{
+        padding:18px;
+    }
+
+    .chart_box{
+        height:170px;
+        font-size:0.9rem;
+    }
+
+    .mini_card{
+        padding:14px;
+        font-size:0.8rem;
+    }
+
+    .pricing_card{
+        padding:30px;
+    }
+}
