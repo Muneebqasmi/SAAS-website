@@ -163,25 +163,6 @@ const testimonialData = [
 
 ];
 
-let testimonialIndex = 0;
-
-function rotateTestimonials() {
-
-    if (!testimonialText || !testimonialAuthor) return;
-
-    testimonialIndex++;
-
-    if (testimonialIndex >= testimonialData.length) {
-        testimonialIndex = 0;
-    }
-
-    testimonialText.innerText = testimonialData[testimonialIndex].quote;
-    testimonialAuthor.innerText = testimonialData[testimonialIndex].author;
-
-}
-
-setInterval(rotateTestimonials, 4000);
-
 
 /* ================= MOBILE MENU (FIXED) ================= */
 
